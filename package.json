@@ -1,0 +1,19 @@
+{
+  "name": "file-size-format",
+  "version": "0.1.0",
+  "description": "Human-readable file sizes, size parsing, and transfer-time estimates.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "keywords": [
+    "file-size",
+    "format",
+    "bandwidth"
+  ]
+}
